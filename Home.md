@@ -11,8 +11,10 @@ The idea behind this project is to make a first step towards real-time coaching 
 
 * [Install](Installing.md)
 * [Run](Running.md)
-* How to:
+<!--
+    * How to:
     * [Add low-level behaviors](HowTo_Add_low_level_behaviors.md)
     * [Add domain description files ("*experiments*")](HowTo_Add_domain_description_files.md)
         * [Initialize the environment using registries](HowTo_Initialize_the_environment_using_registries.md) 
     * [Add templates for conditioning constraint](HowTo_Add_templates_for_conditioning_constraints.md)
+-->
